@@ -12,7 +12,7 @@ source:
   sha256: 839e1dec87741151b9a687e26471b297c54d84a8e6275847bde1d75cfb1ed90c
 
 build:
-  number: 0
+  number: 1
   skip:
     - win     # MSVC can't compile the GCC/Clang vector extensions; upstream ships no Windows wheels either
   script:
@@ -32,7 +32,7 @@ build:
 requirements:
   build:
     - cmake
-    - ninja 
+    - ninja
     - ${{ compiler('cxx') }}
     - ${{ stdlib('c') }}
   host:
